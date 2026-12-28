@@ -229,7 +229,7 @@ function csv() {
 async function load() {
   if (!/^https?:\/\//.test(BASE) || !KEY) {
     $('sub').textContent = 'Not connected yet';
-    note('This page is not connected to the team\'s online map yet. The site's maintainers have not added its settings yet.', true);
+    note('This page is not connected to the team\'s online map yet. Its settings have not been added yet.', true);
     return;
   }
   const headers = { apikey: KEY };
